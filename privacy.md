@@ -6,6 +6,7 @@ This privacy policy governs your use of the software application IDontMind for m
 The Application requires an account to coordinate activities. To provide our core features, we collect and store:
 - **Account Information:** Email address, Display Name, and Authentication ID (via Email or Apple Sign-In).
 - **Activity Data:** Activity names, member roles, and readiness statuses.
+- **Saved Free Time.** If you add recurring hours, a specific date, or custom hours for an activity, we store them with your account so they are available across devices. Activities you enable can use those hours to find overlapping times. You can turn off matching for an activity, remove saved hours, or delete your account in the app.
 - **Device Information:** Push notification tokens to alert you when plans align or activities start.
 
 **2. In-App Purchases and Subscriptions**
